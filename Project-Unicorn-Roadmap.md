@@ -6,3 +6,5 @@ This page outlines the Roadmap for Project Unicorn as a community and as a platf
 * Supporting Project Owners
 * Connecting developers to each other
 * Connecting developers to the right projects
+* Connecting developers to the right opportunities 
+
