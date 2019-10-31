@@ -4,5 +4,5 @@ This page outlines the Roadmap for Project Unicorn as a community and as a platf
 * Open Collaboration Agreement(s)
 * LFR Technology
 * Supporting Project Owners
-* Connecting developers to the right developers
+* Connecting developers to each other
 * Connecting developers to the right projects
