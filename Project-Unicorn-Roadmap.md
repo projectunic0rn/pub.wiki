@@ -4,9 +4,9 @@ Project Unicorn started with the goal of connecting more developers with each ot
  
 # Future
 * [Open Collaboration Agreement(s)](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#open-collaboration-agreements)
-* Connecting developers to each other and the right projects
-* LFR System
-* Supporting Project Owners
+* [Connecting developers to each other and the right projects](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#connecting-developers-to-each-other-and-the-right-projects)
+* [LFR System](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#lfr-system)
+* [Supporting Project Owners](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#supporting-project-owners)
  
 ### Open Collaboration Agreement(s)
 Whether it's revenue sharing, volunteering, an equity split, or just a passion project - having an agreement between collaborating developers helps set the expectations for the project. We think adopting agreements for these projects will help motivate more developers to contribute and help avoid confusion or uncertainty around ownership or the commercialization of software.
