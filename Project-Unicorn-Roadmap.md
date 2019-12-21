@@ -1,4 +1,4 @@
-This page outlines the Roadmap for Project Unicorn as a community and as a platform. It touches on high-level ideas that will guide the development of Project Unicorn for the upcoming months as well as aspirational goals for the upcoming year(s). 
+This page outlines the Roadmap for Project Unicorn as a community and as a platform. It touches on high-level ideas that will guide the development of Project Unicorn for the upcoming months as well as aspirational goals for the upcoming years. 
  
 Project Unicorn started with the goal of connecting more developers with each other to build and ship meaningful software. For each of the ideas below, we'll build out supporting features on the Project Unicorn website to help continue that goal. We'll update this roadmap to reflect changes based on feedback and to include additional future ideas.
  
