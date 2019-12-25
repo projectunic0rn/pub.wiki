@@ -4,14 +4,14 @@ Project Unicorn started with the goal of connecting more developers with each ot
  
 # Future
 * [Open Collaboration Agreement(s)](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#open-collaboration-agreements)
-* [Connecting developers to each other and the right projects](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#connecting-developers-to-each-other-and-the-right-projects)
+* [Project and Developer Discovery](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#project-and-developer-discovery)
 * [LFR System](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#lfr-system)
 * [Supporting Project Owners](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#supporting-project-owners)
  
 ### Open Collaboration Agreement(s)
 Whether it's revenue sharing, volunteering, an equity split, or just a passion project - having an agreement between collaborating developers helps set the expectations for the project. We think adopting agreements for these projects will help motivate more developers to contribute and help avoid confusion or uncertainty around ownership or the commercialization of software.
  
-### Project and Developer Discovery Connecting developers to each other and the right projects
+### Project and Developer Discovery
 Too many developer can't find the right project to contribute to or they aren't connected to the right developer(s). In the area of project and developer discovery - Project Unicorn will optimize for a developer experience that helps make it easier for developers to find the right project and the right teammates to collaborate with. One of the ways we'll do this is by being better at collecting information from developers and projects like languages and technologies of interests, preferred roles (e.g. system developer, full stack developer, etc. ) and by also having a better onboarding experience for developers. By doing a better job here we hope to increase the number of developers that end up contributing to a project they find meaningful and in turn make the community more useful for everyone. 
  
 ### LFR System
