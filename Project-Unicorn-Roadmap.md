@@ -5,7 +5,7 @@ Project Unicorn started with the goal of connecting more developers with each ot
 # Future
 * [Open Collaboration Agreement(s)](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#open-collaboration-agreements)
 * [Project and Developer Discovery](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#project-and-developer-discovery)
-* [LFR System](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#reputation-leveling-system)
+* [Reputation Leveling System](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#reputation-leveling-system)
 * [Supporting Project Owners](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#supporting-project-owners)
  
 ### Open Collaboration Agreement(s)
