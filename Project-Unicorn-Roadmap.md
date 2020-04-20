@@ -5,7 +5,7 @@ Project Unicorn started with the goal of connecting more developers with each ot
 # Future
 * [Open Collaboration Agreement(s)](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#open-collaboration-agreements)
 * [Project and Developer Discovery](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#project-and-developer-discovery)
-* [LFR System](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#lfr-system)
+* [LFR System](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#reputation-leveling-system)
 * [Supporting Project Owners](https://github.com/projectunic0rn/pub/wiki/Project-Unicorn-Roadmap#supporting-project-owners)
  
 ### Open Collaboration Agreement(s)
@@ -14,7 +14,7 @@ Whether it's revenue sharing, volunteering, an equity split, or just a passion p
 ### Project and Developer Discovery
 Many developers struggle finding the right project to contribute to or they aren't connected to the right developer(s). When building out product features, Project Unicorn will optimize for a developer experience that makes it easier for developers to find the right project and the right teammates to collaborate with. One of the ways we'll do this is by being better at collecting information from developers and projects like languages and technologies of interests, timezone, preferred roles (e.g. system developer, full stack developer, etc. ) and by also having a better onboarding experience for developers. By doing a better job here we hope to increase the number of developers that end up contributing to a project they find meaningful and in turn make the community more useful for everyone. 
  
-### Reputation/Leveling System
+### Reputation Leveling System
 A proper reputation and leveling system will help developers stay accountable to projects they commit to. This can take on different forms like a review system or project completion rates and presenting that on developer public profiles. This could also take the form of levels where each level is distinctly defined and reflects on the experience/capabilities of the developer. This would be similar to levels inside of an engineering organization. This reputation/leveling system can serve as a better way to increase developer trust and collaboration. 
  
 ### Supporting Project Owners
